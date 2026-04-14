@@ -1,2 +1,2 @@
 # P3
-Exposure system fpr Durst M605 enlarger
+Exposure system for Durst M605 enlarger
